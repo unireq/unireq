@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / tooling caches
+.idea/
+.vscode/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Test / coverage artifacts
+.coverage
+coverage.xml
+htmlcov/
+
+# Local secrets / env
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
